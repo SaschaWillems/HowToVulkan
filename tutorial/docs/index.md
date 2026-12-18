@@ -7,11 +7,7 @@ SPDX-License-Identifier: CC-BY-SA-4.0
 
 !!! Info
 
-	Last updated 2026-10-30: Updated CMake setup, SDL3 is fetched if not present
-
-!!! Danger
-
-	The Slang version from the LunarG Vulkan SDK 1.4.357.0 has a bug that makes shader compilation fail. If you run into this issue, please update to SDK 1.4.363.0 or download Slang version 2026.17.1 (or newer) from [here](https://github.com/shader-slang/slang/releases).
+	Last updated 2026-12-18: Remove note on Vulkan SDK Slang version issues
 
 ## Intro
 
